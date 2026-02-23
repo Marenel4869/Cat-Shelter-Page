@@ -1,48 +1,40 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <link rel="stylesheet" href="./Contact Information.css">
-    <link rel="icon" href="./favicon-16x16.png">
-    <title>Cozy Cats - Contact Information</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Information</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-    <header>
-        <h1>COZY CATS</h1>
-    </header>
-    
-    <nav>
-        <a href="./index.html">HOME PAGE</a>
-        <a href="./About the Page.html">ABOUT THE PAGE</a>
-        <a href="./Contact Information.html">CONTACT INFORMATION</a>
+    <nav class="main-nav">
+        <a href="Index.html" class="nav-link">HOME</a>
+        <a href="About Me.html" class="nav-link">ABOUT ME</a>
+        <a href="Contact Information.html" class="nav-link active">CONTACT</a>
     </nav>
-    
-    <main>
-        <h2>We would love to hear from you!</h2>
-        <p>If you have any questions, suggestions, or just want to share your cat stories, feel free to reach out.</p>
-        
-        <div class="contact-info">
-            <p><strong>Email:</strong> cozycats@gmail.com</p>
-            <p><strong>Phone:</strong> +63 970 392 5822</p>
-            <p><strong>Address:</strong> 4869 Purr Street, Neko City, Philippines</p>
+
+    <main class="container contact-container">
+        <h1>LET US CONNECT</h1>
+        <p class="subhead">I'm always happy to chat about libraries, information science, or collaborative projects with a coffee.</p>
+
+        <ul class="contact-list">
+            <li><span class="contact-icon">📬</span> marenel.nala@urios.edu.ph</li>
+            <li><span class="contact-icon">🕸️</span> @mnala_infospace</li>
+            <li><span class="contact-icon">📁</span> github / mnala-blis</li>
+            <li><span class="contact-icon">🌐</span> FSUU, Butuan City</li>
+        </ul>
+
+        <div class="message-prompt">
+            <p>Or drop a line here —</p>
+            <div class="fake-input">Your Name</div>
+            <div class="fake-input">Your Message</div>
+            <div class="fake-button">Send</div>
+            <p class="footnote">*This is just a practiced demo, but I really love to hear from you really.</p>
         </div>
-        
-        <form>
-            <label for="name">Your Name:</label>
-            <input type="text" id="name" name="name" required>
-            
-            <label for="email">Your Email:</label>
-            <input type="email" id="email" name="email" required>
-            
-            <label for="message">Message/Suggestions:</label>
-            <textarea id="message" name="message" required></textarea>
-            
-            <button type="submit">SUBMIT</button>
-        </form>
+
+        <footer>
+            <p>☁️ Available for Practicum, Collaborations, and Coffee ☁️</p>
+        </footer>
     </main>
-    
-    <footer>
-        &copy; 2026 COZY CATS
-    </footer>
 </body>
 </html>
