@@ -1,0 +1,80 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: #ffcccb;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    background-color: #f08080;
+    text-align: center;
+    padding: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active {
+    text-decoration: underline;
+}
+
+
+main {
+    padding: 20px;
+    max-width: 600px;
+    margin: auto;
+}
+
+.contact-info {
+    margin-bottom: 20px;
+    background: #ffe4e1;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+form label {
+    margin-top: 10px;
+}
+
+form input, form textarea {
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+form button {
+    margin-top: 15px;
+    background-color: #f08080;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background-color: #e06666;
+}
+
+footer {
+    background-color: #f08080;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
